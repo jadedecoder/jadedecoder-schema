@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or mineral SG baseline, please cite it as below."
+authors:
+  - name: "JadeDecoder Editorial & Engineering Team"
+    website: "https://jadedecoder.com"
+title: "jadedecoder-sg-helper: Hydrostatic Specific Gravity & GB/T 16552 Basic Screener"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+url: "https://jadedecoder.com/tools/density-calculator"

@@ -1,0 +1,17 @@
+{
+  "name": "jadedecoder-sg-helper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lightweight hydrostatic Specific Gravity (SG) calculator & GB/T 16552 basic keyword screener for Chinese jade.",
+  "main": "index.mjs",
+  "license": "MIT",
+  "homepage": "https://jadedecoder.com/tools/density-calculator",
+  "keywords": [
+    "jade",
+    "jadeite",
+    "nephrite",
+    "gemology",
+    "specific-gravity",
+    "gbt-16552"
+  ]
+}
