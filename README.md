@@ -24,6 +24,7 @@ Raw reference tables only cover baseline mineral constants and nomenclature. If 
 - **Free Chinese GB/T 16552 Certificate Checker:** https://jadedecoder.com/tools/certificate-checker
 - **EN/ZH Seller Verification & Dispute Scripts:** https://jadedecoder.com/tools/seller-scripts
 - **Complete 6-Volume Illustrated Playbook Library (578 Pages):** https://jadedecoder.com/playbooks
+- **Bilingual Terminology Dataset (Hugging Face, DOI):** https://doi.org/10.57967/hf/12833
 
 *Contact:* support@jadedecoder.com
 
